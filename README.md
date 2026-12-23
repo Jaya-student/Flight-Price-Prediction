@@ -139,7 +139,7 @@ Flight-Price-Prediction/
 └── README.md
 ```
 
-## 🚀 Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the repository
 
@@ -180,7 +180,7 @@ Open the following address in your browser:
 http://127.0.0.1:5000/
 ```
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Integrate real-time flight information through airline or travel APIs.
 - Improve prediction accuracy using additional features and larger datasets.
@@ -189,19 +189,19 @@ http://127.0.0.1:5000/
 - Improve flight option generation using more detailed historical patterns.
 - Deploy the application on a cloud hosting platform.
 
-## ⚠️ Limitations
+##  Limitations
 
 - Predictions depend on the quality and coverage of historical data.
 - Generated flight options do not represent verified live schedules.
 - Predicted fares may differ from actual airline ticket prices.
 - The duration-based pricing adjustment is an additional heuristic, not a guaranteed market pricing rule.
 
-## 👨‍💻 Author
+##  Author
 
-**Your Name**
+**Jaya Patel**
 
 [GitHub Profile](YOUR_GITHUB_PROFILE_URL) | [LinkedIn Profile](YOUR_LINKEDIN_PROFILE_URL)
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+ If you find this project interesting, consider giving the repository a star!
