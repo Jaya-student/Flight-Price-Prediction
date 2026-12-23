@@ -1,15 +1,15 @@
-# ✈️ Flight Price Prediction System
+#  Flight Price Prediction System
 
 A Machine Learning-based web application that predicts flight ticket prices based on historical flight data. Users can select their source, destination, airline, travel class, and journey date to explore generated flight options with estimated fares.
 
-## 📌 Project Overview
+##  Project Overview
 
 Flight ticket prices vary depending on several factors, such as airline, travel class, route, departure time, journey duration, number of stops, and days remaining before departure.
 
 The objective of this project is to build a machine learning system that analyses historical flight data and predicts ticket prices. A Flask-based web application provides an interactive interface for users to explore flight options and their predicted fares.
 
 
-## 🎯 Objectives
+##  Objectives
 
 - Analyse historical flight data to identify important pricing patterns.
 - Perform data cleaning and preprocessing.
@@ -18,7 +18,7 @@ The objective of this project is to build a machine learning system that analyse
 - Build an interactive flight price prediction website.
 - Generate flight options using historical route and airline patterns.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Category | Technologies |
 |---|---|
@@ -31,7 +31,7 @@ The objective of this project is to build a machine learning system that analyse
 | Model Serialization | Joblib |
 | Development Environment | Google Colab, VS Code |
 
-## 📊 Dataset
+##  Dataset
 
 The project uses historical flight data containing information such as:
 
@@ -48,7 +48,7 @@ The project uses historical flight data containing information such as:
 
 The dataset was cleaned and preprocessed before being used for model training.
 
-## ⚙️ Data Preprocessing
+##  Data Preprocessing
 
 The following preprocessing operations were performed:
 
@@ -60,7 +60,7 @@ The following preprocessing operations were performed:
 6. Converting categorical variables into numerical representations using OneHotEncoder.
 7. Preparing numerical and categorical features using ColumnTransformer and Pipeline.
 
-## 📈 Exploratory Data Analysis (EDA)
+##  Exploratory Data Analysis (EDA)
 
 Exploratory Data Analysis was performed to understand the factors influencing flight ticket prices.
 
@@ -73,7 +73,7 @@ Some of the analyses included:
 - Relationship between days left before departure and ticket prices.
 - Route-wise price analysis.
 
-## 🤖 Machine Learning Models
+##  Machine Learning Models
 
 Multiple regression models were explored to predict flight ticket prices.
 
@@ -97,7 +97,7 @@ The models were evaluated using:
 
 Random Forest performed better than Linear Regression on the evaluated test set.
 
-## 🌐 Web Application
+##  Web Application
 
 The Flask application allows users to:
 
@@ -118,7 +118,7 @@ An additional duration-based pricing adjustment is applied to favour shorter-dur
 
 **Important:** Generated options and adjusted fares are estimates for demonstration purposes, not actual airline quotations.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Flight-Price-Prediction/
