@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyPrice | Flight Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <header class="navbar">
+        <h2>✈ SkyPrice</h2>
+        <a href="/" class="back-link">← New Search</a>
+    </header>
+
+    <main class="results-container">
+
+        <div class="results-heading">
+            <h1>{{ source }} → {{ destination }}</h1>
+
+            <p>
+                {{ journey_date }} |
+                {{ airline }} |
+                {{ flight_class }}
+            </p>
+        </div>
+
+        {% if message %}
+
+            <div class="no-results">
+                <h2>No Flights Found</h2>
+                <p>{{ message }}</p>
+                <a href="/" class="primary-link">Search Again</a>
+            </div>
+
+        {% elif options %}
+
+            <h3 class="options-title">
+                Available Predicted Options ({{ options|length }})
+            </h3>
+
+            {% for flight in options %}
+
+            <div class="flight-card">
+
+                <div class="flight-time">
+                    <span class="small-label">Departure</span>
+                    <h2>{{ flight.departure_time }}</h2>
+                </div>
+
+                <div class="flight-duration">
+                    <span class="small-label">Duration</span>
+                    <h3>{{ (flight.duration // 60)|int }}h
+                        {{ (flight.duration % 60)|int }}m</h3>
+                    <span class="small-label">
+                        {{ flight.stops }} stop(s)
+                    </span>
+                </div>
+
+                <div class="flight-price">
+                    <span class="small-label">Predicted Fare</span>
+                    <h2>₹{{ "{:,.0f}".format(flight.fare) }}</h2>
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+            <p class="disclaimer">
+                These are generated flight options, not live flight schedules.
+                Fares are predictions based on historical data.
+            </p>
+
+        {% endif %}
+
+    </main>
+
+</div>
+
+</body>
+</html>
